@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DuplicateFinder</AssemblyName>
+    <RootNamespace>DuplicateFinder</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Duplicate Finder</Product>
+    <Description>Finds files with identical content in a folder and moves the extra copies you choose to the Recycle Bin.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+  <Import Project="..\shared\Utility.props" />
+</Project>
